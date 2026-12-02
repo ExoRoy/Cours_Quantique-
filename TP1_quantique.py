@@ -1,4 +1,3 @@
-import IPython
 from qiskit.quantum_info import Statevector
 import numpy as np
 from numpy import sqrt
